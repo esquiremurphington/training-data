@@ -1,6 +1,6 @@
 {
-  "last_sync_utc": "2026-12-01T05:00:58.082779+00:00",
-  "last_sync_sgt": "2026-12-01 13:00 SGT",
+  "last_sync_utc": "2026-12-02T00:30:54.742415+00:00",
+  "last_sync_sgt": "2026-12-02 08:30 SGT",
   "ftp": 315,
   "w_prime": 24000,
   "w_prime_tau": 546,
@@ -20,11 +20,11 @@
     "running": "running.csv"
   },
   "rows": {
-    "cycling_deep": 255,
-    "lap_data": 1233,
-    "daily_health": 333,
-    "nutrition": 333,
-    "cycling_ability": 186,
+    "cycling_deep": 256,
+    "lap_data": 1234,
+    "daily_health": 334,
+    "nutrition": 334,
+    "cycling_ability": 187,
     "running": 3
   }
 }
