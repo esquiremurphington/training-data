@@ -1,6 +1,6 @@
 {
-  "last_sync_utc": "2026-12-17T05:00:51.691804+00:00",
-  "last_sync_sgt": "2026-12-17 13:00 SGT",
+  "last_sync_utc": "2026-12-18T00:30:43.476655+00:00",
+  "last_sync_sgt": "2026-12-18 08:30 SGT",
   "ftp": 315,
   "w_prime": 24000,
   "w_prime_tau": 546,
@@ -22,9 +22,9 @@
   "rows": {
     "cycling_deep": 266,
     "lap_data": 1244,
-    "daily_health": 349,
-    "nutrition": 349,
-    "cycling_ability": 202,
+    "daily_health": 350,
+    "nutrition": 350,
+    "cycling_ability": 203,
     "running": 3
   }
 }
